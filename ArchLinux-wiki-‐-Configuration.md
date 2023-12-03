@@ -1,9 +1,7 @@
-##### .Xresources
+#### .Xresources
+`.Xresources` is the settings file that lets the user configure settings for X client applications.
 
-
-To use the file `.Xresources`, need to import it into your profile folder (in some distributions it is created by default).<br>
-
-READ ME - https://en.wikipedia.org/wiki/X_resources
+_For information - https://wiki.archlinux.org/title/X_resources; https://en.wikipedia.org/wiki/X_resources_
 | Linux                     | Path                   |
 | ------------------------- | -----------------------|
 | Your profile              | `~/.Xresources`        |
